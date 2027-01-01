@@ -19,7 +19,7 @@
             "open_issues": 81,
             "owner": "TheGamesDB",
             "repo": "TheGamesDB",
-            "stars": 139,
+            "stars": 141,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:23.184Z"
@@ -173,7 +173,7 @@
             "open_issues": 171,
             "owner": "microsoft",
             "repo": "malmo",
-            "stars": 4261,
+            "stars": 4259,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:23.184Z"
@@ -194,7 +194,7 @@
             "open_issues": 62,
             "owner": "openai",
             "repo": "retro",
-            "stars": 3581,
+            "stars": 3580,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:23.184Z"
@@ -211,11 +211,11 @@
             "id": 23038334,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T23:38:10Z",
-            "open_issues": 474,
+            "last_commit": "2027-01-01T18:00:59Z",
+            "open_issues": 476,
             "owner": "crawl",
             "repo": "crawl",
-            "stars": 3093,
+            "stars": 3131,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:23.184Z"
@@ -232,19 +232,25 @@
             "id": 38127500,
             "language": "C++",
             "license": null,
-            "last_commit": "2026-12-01T18:26:30Z",
+            "last_commit": "2026-12-29T13:51:53Z",
             "open_issues": 39,
             "owner": "Farama-Foundation",
             "repo": "ViZDoom",
-            "stars": 2115,
+            "stars": 2120,
             "topics": [
+              "cpp",
               "deep-learning",
+              "deep-reinforcement-learning",
               "doom",
-              "examples",
+              "farama-foundation",
+              "first-person-shooter",
+              "game-ai",
               "gymnasium",
               "gymnasium-environment",
+              "multiplayer",
               "python",
               "reinforcement-learning",
+              "visual-reinforcement-learning",
               "vizdoom"
             ]
           },
@@ -266,7 +272,7 @@
             "open_issues": 22,
             "owner": "microsoft",
             "repo": "CyberBattleSim",
-            "stars": 1804,
+            "stars": 1809,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:23.184Z"
@@ -283,11 +289,11 @@
             "id": 141907764,
             "language": "C",
             "license": "GPL-2.0",
-            "last_commit": "2026-08-24T23:41:08Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-21T14:29:12Z",
+            "open_issues": 6,
             "owner": "klaussilveira",
             "repo": "qengine",
-            "stars": 894,
+            "stars": 898,
             "topics": [
               "3d-engine",
               "3d-game",
@@ -312,11 +318,11 @@
             "id": 46502582,
             "language": "Lua",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-16T13:45:37Z",
-            "open_issues": 57,
+            "last_commit": "2026-12-31T08:23:37Z",
+            "open_issues": 59,
             "owner": "Wargus",
             "repo": "wargus",
-            "stars": 456,
+            "stars": 464,
             "topics": [
               "help-wanted"
             ]
@@ -339,7 +345,7 @@
             "open_issues": 4,
             "owner": "Farama-Foundation",
             "repo": "MicroRTS",
-            "stars": 369,
+            "stars": 370,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:23.184Z"
@@ -360,7 +366,7 @@
             "open_issues": 3,
             "owner": "polyworld",
             "repo": "polyworld",
-            "stars": 216,
+            "stars": 218,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:23.184Z"
@@ -505,11 +511,11 @@
                 "id": 22486533,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T19:38:17Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-19T19:34:46Z",
+                "open_issues": 6,
                 "owner": "00-Evan",
                 "repo": "shattered-pixel-dungeon",
-                "stars": 6912,
+                "stars": 7042,
                 "topics": [
                   "android",
                   "game",
@@ -537,7 +543,7 @@
                 "open_issues": 58,
                 "owner": "watabou",
                 "repo": "pixel-dungeon",
-                "stars": 4005,
+                "stars": 4017,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:23.184Z"
@@ -554,11 +560,11 @@
                 "id": 31075682,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-24T16:37:42Z",
-                "open_issues": 7,
+                "last_commit": "2026-12-21T20:00:10Z",
+                "open_issues": 6,
                 "owner": "HabitRPG",
                 "repo": "habitica-android",
-                "stars": 1846,
+                "stars": 1858,
                 "topics": [
                   "android",
                   "android-studio",
@@ -598,7 +604,7 @@
                 "open_issues": 14,
                 "owner": "MattSurabian",
                 "repo": "DuckHunt-JS",
-                "stars": 640,
+                "stars": 641,
                 "topics": [
                   "audio",
                   "canvas",
@@ -629,7 +635,7 @@
                 "open_issues": 17,
                 "owner": "robertkleffner",
                 "repo": "mariohtml5",
-                "stars": 534,
+                "stars": 533,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:23.184Z"
@@ -756,7 +762,7 @@
             "open_issues": 2,
             "owner": "TorchCraft",
             "repo": "StarData",
-            "stars": 576,
+            "stars": 577,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:23.184Z"
@@ -777,7 +783,7 @@
             "open_issues": 3,
             "owner": "oscarmcnulty",
             "repo": "gta-3d-dataset",
-            "stars": 149,
+            "stars": 147,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:23.184Z"
@@ -823,7 +829,7 @@
             "open_issues": 2,
             "owner": "oganm",
             "repo": "dnddata",
-            "stars": 123,
+            "stars": 124,
             "topics": [
               "5e",
               "dnd",
@@ -851,7 +857,7 @@
             "open_issues": 2,
             "owner": "cheahjs",
             "repo": "bravefrontier_data",
-            "stars": 67,
+            "stars": 68,
             "topics": [
               "bravefrontier",
               "dataset"
@@ -871,11 +877,11 @@
             "id": 1002079658,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T04:46:53Z",
-            "open_issues": 28,
+            "last_commit": "2027-01-01T14:58:41Z",
+            "open_issues": 33,
             "owner": "diogoseca",
             "repo": "bjjgraph",
-            "stars": 38,
+            "stars": 42,
             "topics": [
               "bjj",
               "brazilian-jiu-jitsu",
@@ -897,27 +903,6 @@
         },
         {
           "node_type": "item",
-          "title": "GamingVideoSET",
-          "description": "A Dataset for Gaming Video Streaming Applications. Paper",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 333043420,
-            "language": null,
-            "license": null,
-            "last_commit": "2025-05-08T13:31:54Z",
-            "open_issues": 0,
-            "owner": "NabajeetBarman",
-            "repo": "GamingHDRVideoSET",
-            "stars": 8,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T21:15:23.184Z"
-        },
-        {
-          "node_type": "item",
           "title": "OSTDB",
           "description": "Official video game soundtracks (2,300+ albums for 1,800+ games) with Spotify, Apple Music and album.link URLs, as CSV, JSON and SQLite. Website, API.",
           "children": [],
@@ -927,12 +912,12 @@
             "homepage": "https://ostdb.net",
             "id": 1345682647,
             "language": null,
-            "license": "NOASSERTION",
-            "last_commit": "2026-12-02T08:00:55Z",
-            "open_issues": 157,
+            "license": "CC-BY-SA-4.0",
+            "last_commit": "2027-01-01T18:30:41Z",
+            "open_issues": 844,
             "owner": "OSTDB",
             "repo": "soundtracks",
-            "stars": 6,
+            "stars": 9,
             "topics": [
               "apple-music",
               "database",
@@ -950,6 +935,27 @@
             ]
           },
           "first_seen": "2026-10-26T17:00:23.826Z"
+        },
+        {
+          "node_type": "item",
+          "title": "GamingVideoSET",
+          "description": "A Dataset for Gaming Video Streaming Applications. Paper",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 333043420,
+            "language": null,
+            "license": null,
+            "last_commit": "2025-05-08T13:31:54Z",
+            "open_issues": 0,
+            "owner": "NabajeetBarman",
+            "repo": "GamingHDRVideoSET",
+            "stars": 7,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T21:15:23.184Z"
         },
         {
           "node_type": "item",
@@ -1102,6 +1108,43 @@
           "first_seen": "2026-10-11T16:25:26.370Z"
         },
         {
+          "node_type": "item",
+          "title": "Poker Open Data",
+          "description": "Preflop all-in equity of all 169 hold'em starting hands against 1, 2 and 5 random hands, plus 6-max push/fold solver ranges for 2 to 14 big blinds, as CSV (CC BY 4.0). Website.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Free push/fold chart for poker tournaments (2-14 big blinds) and preflop equity of all 169 Texas Hold'em hands. CC BY data by PokerEFX",
+            "homepage": "https://pokerefx.com/",
+            "id": 1491162659,
+            "language": "C",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-29T00:11:02Z",
+            "open_issues": 0,
+            "owner": "reflexkik-blip",
+            "repo": "poker-open-data",
+            "stars": 0,
+            "topics": [
+              "csv",
+              "dataset",
+              "embed",
+              "game-theory",
+              "hand-history",
+              "hand-replayer",
+              "open-data",
+              "poker",
+              "poker-equity",
+              "poker-tournament",
+              "poker-widget",
+              "push-fold",
+              "push-fold-chart",
+              "texas-holdem",
+              "winamax"
+            ]
+          },
+          "first_seen": "2027-01-01T18:34:40.849Z"
+        },
+        {
           "children": [
             {
               "node_type": "item",
@@ -1178,7 +1221,7 @@
             "open_issues": 128,
             "owner": "openai",
             "repo": "gym",
-            "stars": 37235,
+            "stars": 37227,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:23.184Z"
@@ -1199,7 +1242,7 @@
             "open_issues": 1,
             "owner": "leereilly",
             "repo": "games",
-            "stars": 25021,
+            "stars": 25044,
             "topics": [
               "game",
               "game-development",
@@ -1224,10 +1267,10 @@
             "language": null,
             "license": "CC-BY-SA-4.0",
             "last_commit": "2026-08-25T18:12:52Z",
-            "open_issues": 53,
+            "open_issues": 101,
             "owner": "Calinou",
             "repo": "awesome-gamedev",
-            "stars": 3243,
+            "stars": 3306,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1251,10 +1294,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-11T21:46:24Z",
-            "open_issues": 0,
+            "open_issues": 12,
             "owner": "michelpereira",
             "repo": "awesome-games-of-coding",
-            "stars": 2178,
+            "stars": 2184,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1278,11 +1321,11 @@
             "id": 55614000,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-11-07T11:29:12Z",
-            "open_issues": 20,
+            "last_commit": "2027-01-01T10:39:02Z",
+            "open_issues": 37,
             "owner": "soruly",
             "repo": "awesome-acg",
-            "stars": 1483,
+            "stars": 1489,
             "topics": [
               "anime",
               "awesome",
@@ -1304,7 +1347,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-24T03:43:43Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "Strift",
             "repo": "awesome-esports",
             "stars": 106,
@@ -1349,10 +1392,10 @@
             "archived": false,
             "description": "Open data from PlayerSells: aggregate measurements of X, Telegram, YouTube, TikTok, Bluesky, Kick and Twitch (CC BY 4.0)",
             "homepage": "https://playersells.com",
-            "id": 1408130316,
+            "id": 1486987590,
             "language": "Python",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-12-01T08:18:52Z",
+            "last_commit": "2026-12-29T08:29:52Z",
             "open_issues": 0,
             "owner": "playersells",
             "repo": "open-data",
@@ -1370,14 +1413,14 @@
               "youtube"
             ]
           },
-          "first_seen": "2026-10-11T16:25:26.370Z"
+          "first_seen": "2027-01-01T18:34:40.849Z"
         }
       ],
       "title": "Miscellaneous"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T08:16:34.155Z",
+    "last_updated": "2027-01-01T18:34:40.849Z",
     "original_repository_info": {
       "archived": false,
       "description": ":video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games",
@@ -1385,11 +1428,11 @@
       "id": 151342385,
       "language": null,
       "license": "CC-BY-4.0",
-      "last_commit": "2026-11-28T23:30:54Z",
-      "open_issues": 8,
+      "last_commit": "2026-12-26T18:51:19Z",
+      "open_issues": 22,
       "owner": "leomaurodesenv",
       "repo": "game-datasets",
-      "stars": 1148,
+      "stars": 1158,
       "topics": [
         "artificial-intelligence",
         "awesome",
@@ -1402,7 +1445,7 @@
         "games"
       ]
     },
-    "original_repository_sha": "b2c979c765f5355874189cca6fdf727248d0d1a9",
+    "original_repository_sha": "d4dec58d085e298405258911ac3d40d9303ef172",
     "enhanced_repository": "enhansome/enhansome-game-datasets",
     "enhanced_repository_description": null,
     "title": ":video_game: Awesome Game Datasets with stars"

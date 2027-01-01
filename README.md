@@ -36,7 +36,7 @@ For suggestions or questions, open an issue. To contribute, read [this](CONTRIBU
 
 API is *"a set of functions and procedures allowing the creation of applications that access the features or data of an operating system, application, or other service"* (Google).
 
-* [TGDB](https://github.com/TheGamesDB/TheGamesDB/) ⭐ 139 | 🐛 81 | 🌐 JavaScript | 📅 2017-07-11 - General information of games from any platform. [Website](https://thegamesdb.net/).
+* [TGDB](https://github.com/TheGamesDB/TheGamesDB/) ⭐ 141 | 🐛 81 | 🌐 JavaScript | 📅 2017-07-11 - General information of games from any platform. [Website](https://thegamesdb.net/).
 * [vgchartzScrape](https://github.com/GregorUT/vgchartzScrape) ⭐ 86 | 🐛 6 | 🌐 Python | 📅 2022-11-11 - Crawler from [VGChartz](http://www.vgchartz.com).
 * [smm-course-viewer](https://github.com/leomaurodesenv/smm-course-viewer) ⭐ 21 | 🐛 19 | 🌐 JavaScript | 📅 2019-05-06 - Read courses from Super Mario Maker saves.
 * [smm-course-search](https://github.com/leomaurodesenv/smm-course-search) ⭐ 4 | 🐛 1 | 🌐 JavaScript | 📅 2026-02-21 - Search courses from Super Mario Maker game.
@@ -45,6 +45,7 @@ API is *"a set of functions and procedures allowing the creation of applications
 * [Battle.net](https://develop.battle.net/) - Collection of games developed by [Blizzard](https://www.blizzard.com).
 * [Battlefield 4 Stats](https://bf4db.com/stats) - Stats, rankings, and progression of a player.
 * [BoardGameGeek](https://boardgamegeek.com/wiki/page/BGG_XML_API2) - Board games data.
+* [Firecrawl Alexandria](https://alexandria.firecrawl.dev/providers/store-steampowered-com?utm_source=game-datasets\&utm_medium=integration) - Steam store game search, app details, regional prices, reviews, news, most-played and top-seller charts.
 * [Giant Bomb](https://www.giantbomb.com/api/) - Game data and players review.
 * [IGDB](https://www.igdb.com/api) - General information of games from any platform.
 * [Marvel Developer](https://developer.marvel.com/) - Information about Marvel's vast library of comics.
@@ -55,9 +56,11 @@ API is *"a set of functions and procedures allowing the creation of applications
 * [PandaScore](https://pandascore.co/) - Realtime eSports data.
 * [PokéAPI](https://pokeapi.co/) - Pokémon data of all generations.
 * [Riot Games](https://developer.riotgames.com/) - Active games, match history, and ranked statistics.
+* [ServerRoam](https://serverroam.com/developers/api) - Public API for multiplayer server discovery, player counts, and recent activity across Minecraft, FiveM, and RedM.
 * [Steam Database](https://github.com/SteamDatabase) - Series of tools to Steam data. [Website](https://steamdb.info/).
 * [Steam Spy](https://github.com/topics/steamspy) - Game statistical from Steam users profiles.
 * [Steam Web API](https://developer.valvesoftware.com/wiki/Steam_Web_API) - Query tool from Steam.
+* [The Board Game Database](https://theboardgamedb.com/developers) - Board games data: credits, awards, editions and critics' scores in 7 languages, free and with no key to read. [Website](https://theboardgamedb.com).
 * [unicum.gg](https://unicum.gg/docs) - World of Tanks player, clan, tank and map statistics across EU, NA and Asia, free and with no key. [Website](https://unicum.gg).
 * [WhatoPlay](https://whatoplay.com) - Game reviews and ratings aggregator, and a recommender for discovering games.
 * [Xbox LIVE API](https://github.com/xboxapi) - Games, apps, users stats and messages. [paper](https://doi.org/10.1145/1943552.1943569).
@@ -68,13 +71,13 @@ API is *"a set of functions and procedures allowing the creation of applications
 
 * [Malmo](https://github.com/Microsoft/malmo) ⚠️ Archived - Platform built on top of [Minecraft](https://www.minecraft.net/en-us/) game.
 * [Retro Contest](https://github.com/openai/retro) ⚠️ Archived - Competition on SEGA Genesis games. [Website](https://openai.com/blog/retro-contest/).
-* [Dungeon Crawl: Stone Soup](https://github.com/crawl/crawl) ⭐ 3,093 | 🐛 474 | 🌐 C++ | 📅 2026-11-30 - Roguelike adventure.
-* [Visual Doom AI Competition](https://github.com/mwydmuch/ViZDoom) ⭐ 2,115 | 🐛 39 | 🌐 C++ | 📅 2026-12-01 - Doom game competition.
-* [CyberBattleSim](https://github.com/microsoft/CyberBattleSim) ⭐ 1,804 | 🐛 22 | 🌐 Jupyter Notebook | 📅 2026-11-13 - Experimentation platform to investigate automated agents. [Website](https://www.microsoft.com/en-us/research/project/cyberbattlesim/).
-* [qengine](https://github.com/klaussilveira/qengine) ⭐ 894 | 🐛 8 | 🌐 C | 📅 2026-08-24 - Retro game engine.
-* [Wargus](https://github.com/Wargus/wargus) ⭐ 456 | 🐛 57 | 🌐 Lua | 📅 2026-11-16 - Real-time strategy game. [Website](https://wargus.github.io/).
-* [microRTS](https://github.com/santiontanon/microrts) ⭐ 369 | 🐛 4 | 🌐 Java | 📅 2025-08-11 - RTS game competition. [PT-BR](https://github.com/rubensolv/MicroRTS) ⭐ 5 | 🐛 2 | 🌐 Java | 📅 2021-06-08.
-* [polyworld](https://github.com/polyworld/polyworld) ⭐ 216 | 🐛 3 | 🌐 C++ | 📅 2025-09-21 - Artificial life system.
+* [Dungeon Crawl: Stone Soup](https://github.com/crawl/crawl) ⭐ 3,131 | 🐛 476 | 🌐 C++ | 📅 2027-01-01 - Roguelike adventure.
+* [Visual Doom AI Competition](https://github.com/mwydmuch/ViZDoom) ⭐ 2,120 | 🐛 39 | 🌐 C++ | 📅 2026-12-29 - Doom game competition.
+* [CyberBattleSim](https://github.com/microsoft/CyberBattleSim) ⭐ 1,809 | 🐛 22 | 🌐 Jupyter Notebook | 📅 2026-11-13 - Experimentation platform to investigate automated agents. [Website](https://www.microsoft.com/en-us/research/project/cyberbattlesim/).
+* [qengine](https://github.com/klaussilveira/qengine) ⭐ 898 | 🐛 6 | 🌐 C | 📅 2026-12-21 - Retro game engine.
+* [Wargus](https://github.com/Wargus/wargus) ⭐ 464 | 🐛 59 | 🌐 Lua | 📅 2026-12-31 - Real-time strategy game. [Website](https://wargus.github.io/).
+* [microRTS](https://github.com/santiontanon/microrts) ⭐ 370 | 🐛 4 | 🌐 Java | 📅 2025-08-11 - RTS game competition. [PT-BR](https://github.com/rubensolv/MicroRTS) ⭐ 5 | 🐛 2 | 🌐 Java | 📅 2021-06-08.
+* [polyworld](https://github.com/polyworld/polyworld) ⭐ 218 | 🐛 3 | 🌐 C++ | 📅 2025-09-21 - Artificial life system.
 * [Text-Based Adventure AI Competition](https://github.com/Atkrye/IEEE-CIG-Text-Adventurer-Competition) ⭐ 29 | 🐛 3 | 🌐 Java | 📅 2018-07-27 - Text-adventure game competition. [Website](http://atkrye.github.io/IEEE-CIG-Text-Adventurer-Competition/).
 * [Dungeon and Cave Generation](https://github.com/sentientdesigns/constructive) ⭐ 21 | 🐛 0 | 🌐 Processing | 📅 2018-02-08 - Constructive generation methods for dungeons and levels.
 * [Morai-Maker-Engine](https://github.com/mguzdial3/Morai-Maker-Engine) ⭐ 20 | 🐛 0 | 🌐 C# | 📅 2019-07-26 - Cooperative game level editor. [Paper](http://dx.doi.org/10.1145/3290605.3300854).
@@ -98,14 +101,14 @@ API is *"a set of functions and procedures allowing the creation of applications
 
 ### Mobile
 
-* [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) ⭐ 6,912 | 🐛 8 | 🌐 Java | 📅 2026-11-25 - Improved Pixel Dungeon.
-* [Pixel Dungeon](https://github.com/watabou/pixel-dungeon) ⭐ 4,005 | 🐛 58 | 🌐 Java | 📅 2019-07-23 - Roguelike game.
-* [Habitica](https://github.com/HabitRPG/habitica-android) ⭐ 1,846 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-24 - Gamify your life.
+* [Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) ⭐ 7,042 | 🐛 6 | 🌐 Java | 📅 2026-12-19 - Improved Pixel Dungeon.
+* [Pixel Dungeon](https://github.com/watabou/pixel-dungeon) ⭐ 4,017 | 🐛 58 | 🌐 Java | 📅 2019-07-23 - Roguelike game.
+* [Habitica](https://github.com/HabitRPG/habitica-android) ⭐ 1,858 | 🐛 6 | 🌐 Kotlin | 📅 2026-12-21 - Gamify your life.
 
 ### Web
 
-* [Duck Hunt](https://github.com/MattSurabian/DuckHunt-JS) ⭐ 640 | 🐛 14 | 🌐 JavaScript | 📅 2026-06-30 - Shooting game in ducks. [Play](http://duckhuntjs.com/).
-* [Infinite Mario Bros](https://github.com/robertkleffner/mariohtml5) ⭐ 534 | 🐛 17 | 🌐 JavaScript | 📅 2022-12-06 - Super Mario Bros. [Play](https://openhtml5games.github.io/games-mirror/dist/mariohtml5/main.html).
+* [Duck Hunt](https://github.com/MattSurabian/DuckHunt-JS) ⭐ 641 | 🐛 14 | 🌐 JavaScript | 📅 2026-06-30 - Shooting game in ducks. [Play](http://duckhuntjs.com/).
+* [Infinite Mario Bros](https://github.com/robertkleffner/mariohtml5) ⭐ 533 | 🐛 17 | 🌐 JavaScript | 📅 2022-12-06 - Super Mario Bros. [Play](https://openhtml5games.github.io/games-mirror/dist/mariohtml5/main.html).
 * [Onslaught! Arena](https://github.com/lostdecade/onslaught_arena) ⭐ 204 | 🐛 3 | 🌐 JavaScript | 📅 2017-04-04 - Fight off hordes of medieval monsters. [Play](http://arcade.lostdecadegames.com/onslaught-arena/).
 * [Digger](https://github.com/lutzroeder/digger) ⚠️ Archived - Boulderdash game.
 * [TapAI](https://github.com/leomaurodesenv/TapAI) ⭐ 1 | 🐛 0 | 🌐 HTML | 📅 2019-02-09 - User interactions with a tap on screen game.
@@ -132,19 +135,20 @@ API is *"a set of functions and procedures allowing the creation of applications
 
 * [The Quick, Draw! Dataset](https://github.com/googlecreativelab/quickdraw-dataset) ⚠️ Archived - Collection of 50 million drawings across 345 categories.
 * [StarData](https://github.com/TorchCraft/StarData) ⚠️ Archived - Matches, videos, etc. [paper](https://arxiv.org/abs/1708.02139).
-* [GTA-3D Dataset](https://github.com/oscarmcnulty/gta-3d-dataset) ⭐ 149 | 🐛 3 | 🌐 Python | 📅 2022-06-07 - 2D and 3D images from Grand Theft Auto 5 game.
+* [GTA-3D Dataset](https://github.com/oscarmcnulty/gta-3d-dataset) ⭐ 147 | 🐛 3 | 🌐 Python | 📅 2022-06-07 - 2D and 3D images from Grand Theft Auto 5 game.
 * [Pokémon GO Pokédex](https://github.com/Biuni/PokemonGO-Pokedex) ⭐ 134 | 🐛 1 | 📅 2017-01-28 - Encyclopedia Pokemon.
-* [dnddata](https://github.com/oganm/dnddata) ⭐ 123 | 🐛 2 | 🌐 R | 📅 2022-08-24 - Dataset of Dungeons and Dragons characters.
+* [dnddata](https://github.com/oganm/dnddata) ⭐ 124 | 🐛 2 | 🌐 R | 📅 2022-08-24 - Dataset of Dungeons and Dragons characters.
 * [bravefrontier\_data](https://github.com/cheahjs/bravefrontier_data) ⚠️ Archived - Mobile game data, items and missions information.
-* [BJJGraph](https://github.com/diogoseca/bjjgraph) ⭐ 38 | 🐛 28 | 🌐 JavaScript | 📅 2026-12-02 - Transition graph behind a Brazilian jiu-jitsu sparring game, with estimated gi and no-gi outcome probabilities.
-* [GamingVideoSET](https://github.com/NabajeetBarman/GamingHDRVideoSET) ⭐ 8 | 🐛 0 | 📅 2025-05-08 - A Dataset for Gaming Video Streaming Applications. [Paper](https://ieeexplore.ieee.org/document/8463362)
-* [OSTDB](https://github.com/OSTDB/soundtracks) ⭐ 6 | 🐛 157 | 📅 2026-12-02 - Official video game soundtracks (2,300+ albums for 1,800+ games) with Spotify, Apple Music and album.link URLs, as CSV, JSON and SQLite. [Website](https://ostdb.net), [API](https://ostdb.net/api).
+* [BJJGraph](https://github.com/diogoseca/bjjgraph) ⭐ 42 | 🐛 33 | 🌐 JavaScript | 📅 2027-01-01 - Transition graph behind a Brazilian jiu-jitsu sparring game, with estimated gi and no-gi outcome probabilities.
+* [OSTDB](https://github.com/OSTDB/soundtracks) ⭐ 9 | 🐛 844 | 📅 2027-01-01 - Official video game soundtracks (2,300+ albums for 1,800+ games) with Spotify, Apple Music and album.link URLs, as CSV, JSON and SQLite. [Website](https://ostdb.net), [API](https://ostdb.net/api).
+* [GamingVideoSET](https://github.com/NabajeetBarman/GamingHDRVideoSET) ⭐ 7 | 🐛 0 | 📅 2025-05-08 - A Dataset for Gaming Video Streaming Applications. [Paper](https://ieeexplore.ieee.org/document/8463362)
 * [Nash Push/Fold Ranges for Tournament Poker](https://github.com/hasuwini77/push-fold-ranges) ⭐ 2 | 🐛 0 | 📅 2026-10-12 - Chip-EV Nash shove frequency for all 169 hold'em hands at every seat, 1 to 25 big blinds.
 * [Boltshorts Mobile Games Data](https://github.com/phescobbar/mobile-games-data) ⭐ 1 | 🐛 0 | 📅 2026-11-04 - Store facts for \~8,000 iPhone and Android games from the US App Store and Google Play: ratings, downloads, prices, ads and in-app purchase labels, download sizes and chart positions, with dated snapshots. CSV, CC BY 4.0.
 * [GameScope](https://rajeshsureddi.github.io/GameScope/) - Gaming video quality dataset: 4,048 UGC and PGC clips from 74 games, encoded with H.264, H.265 and AV1, each with about 37 mean opinion scores plus quality attributes. [Paper](https://arxiv.org/abs/2605.01272), [Code](https://github.com/rajeshsureddi/GameScope) ⭐ 1 | 🐛 1 | 🌐 CSS | 📅 2026-05-05.
 * [Scrabble](https://github.com/onzie9/Quackle_Self_Play) ⭐ 1 | 🐛 0 | 📅 2019-01-26 - Data Quackle game matches.
 * [Co-op Game Night Data](https://github.com/gegewang774-hue/coop-game-night-data) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-02 - Dated co-op game metadata with official sources, player-cap uncertainty, CSV and JSON exports, and a local filtering tool.
 * [Planet Zoo 2 launch dataset](https://github.com/odebo/planet-zoo-2-dataset) ⭐ 0 | 🐛 0 | 📅 2026-10-20 - Species data with biome, enclosure, taxonomy and conservation fields, plus a pairwise cohabitation compatibility matrix.
+* [Poker Open Data](https://github.com/reflexkik-blip/poker-open-data) ⭐ 0 | 🐛 0 | 🌐 C | 📅 2026-12-29 - Preflop all-in equity of all 169 hold'em starting hands against 1, 2 and 5 random hands, plus 6-max push/fold solver ranges for 2 to 14 big blinds, as CSV (CC BY 4.0). [Website](https://pokerefx.com/).
 * [(LoL) League of Legends Ranked Games](https://www.kaggle.com/datasnaek/league-of-legends) - Matches details from ranked games.
 * [17K Mobile Strategy Games](https://www.kaggle.com/tristan581/17k-apple-app-store-strategy-games) - Strategy games from the Apple App Store.
 * [2018 FIFA World Cup Squads](https://www.kaggle.com/cclayford/2018-fifa-world-cup-squads) - Squad details for teams participating in the World Cup.
@@ -152,6 +156,7 @@ API is *"a set of functions and procedures allowing the creation of applications
 * [380,000 Guesses Dataset - Higher or Lower?](https://www.kaggle.com/sdobson46/higher-or-lower-game) - Real-world game data of guessing a number.
 * [Age of Empires 2: Definitive Edition 225.000 Games](https://www.kaggle.com/datasets/nicoelbert/aoe-matchups) - Data about match ups, outcomes and game states over the time in 225.000 AoE2 matches.
 * [Animal Crossing New Horizons Catalog](https://www.kaggle.com/datasets/jessicali9530/animal-crossing-new-horizons-nookplaza-dataset) - Comprehensive inventory of items, villagers, clothing, fish/bugs etc.
+* [battle.training open data](https://battle.training/data) - Bot rankings and win, loss, and draw counts from a programming game, available as CSV and JSON under CC BY 4.0.
 * [Board Game Data](https://www.kaggle.com/mrpantherson/board-game-data) - Data from board games.
 * [Board Games Dataset](https://www.kaggle.com/datasets/sujaykapadnis/board-games) - Board Games Dataset from [BoardGameGeek](https://www.boardgamegeek.com/).
 * [Board Games Dataset](https://www.kaggle.com/datasets/gabrio/board-games-dataset) - Attributes and the ratings from board games in [BoardGameGeek](https://www.boardgamegeek.com/).
@@ -252,6 +257,7 @@ API is *"a set of functions and procedures allowing the creation of applications
 * [Markan](https://markan.games) - Free Steam market data for about 200,000 games and DLC, with sales and revenue estimates, a GraphQL API, an MCP server and Google Sheets and Excel add-ins.
 * [Newzoo](https://newzoo.com/) - View on the games market. Unparalleled insights and value.
 * [Statista, Video Games](https://www.statista.com/topics/868/video-games/) - Market and opinion research institutes and data derived from the economic sector.
+* [SteamVaults Market Report](https://steamvaults.org/market-report) - Dated Steam Community Market snapshots of lowest asking prices and active listings for Counter-Strike 2, Dota 2, Rust, and Team Fortress 2, with a downloadable CSV.
 
 ***
 
@@ -259,12 +265,12 @@ API is *"a set of functions and procedures allowing the creation of applications
 
 * [Gym OpenAI](https://github.com/openai/gym) ⚠️ Archived - Game toolkit for reinforcement learning algorithms.
 * [Games on GitHub](https://github.com/leereilly/games) ⚠️ Archived - Popular videos games hosted in GitHub.
-* [Awesome Gamedev](https://github.com/Calinou/awesome-gamedev) ⭐ 3,243 | 🐛 53 | 📅 2026-08-25 - Collection of open-source games.
-* [Games of Coding](https://github.com/michelpereira/awesome-gamesofcoding) ⭐ 2,178 | 🐛 0 | 📅 2026-11-11 - Games to teach programming language.
-* [Awesome ACG](https://github.com/soruly/awesome-acg) ⭐ 1,483 | 🐛 20 | 📅 2026-11-07 - Technologies related to anime, comic and games.
-* [Awesome Esports](https://github.com/strift/awesome-esports) ⭐ 106 | 🐛 4 | 📅 2026-11-24 - Competitiosn using video games.
+* [Awesome Gamedev](https://github.com/Calinou/awesome-gamedev) ⭐ 3,306 | 🐛 101 | 📅 2026-08-25 - Collection of open-source games.
+* [Games of Coding](https://github.com/michelpereira/awesome-gamesofcoding) ⭐ 2,184 | 🐛 12 | 📅 2026-11-11 - Games to teach programming language.
+* [Awesome ACG](https://github.com/soruly/awesome-acg) ⭐ 1,489 | 🐛 37 | 📅 2027-01-01 - Technologies related to anime, comic and games.
+* [Awesome Esports](https://github.com/strift/awesome-esports) ⭐ 106 | 🐛 5 | 📅 2026-11-24 - Competitiosn using video games.
 * [datasets-games](https://github.com/cncplyr/datasets-games) ⭐ 14 | 🐛 0 | 📅 2026-06-10 - Datasets from a variety of games.
-* [PlayerSells Open Data](https://github.com/playersells/open-data/) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Measured streaming and creator datasets: Kick and Twitch viewing by category, simulcasting, and follower and engagement benchmarks (CC BY 4.0).
+* [PlayerSells Open Data](https://github.com/playersells/open-data/) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-29 - Measured streaming and creator datasets: Kick and Twitch viewing by category, simulcasting, and follower and engagement benchmarks (CC BY 4.0).
 * [Academic Torrents](http://academictorrents.com/) - Sharing enormous datasets.
 * [AWS Datasets](https://aws.amazon.com/datasets/) - Amazon public datasets.
 * [data.world](https://data.world) - Datasets.
@@ -286,4 +292,4 @@ API is *"a set of functions and procedures allowing the creation of applications
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
